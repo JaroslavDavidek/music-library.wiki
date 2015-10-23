@@ -1,1 +1,1 @@
-http://i60.tinypic.com/30ww6kl.png
+![](http://i60.tinypic.com/30ww6kl.png)
