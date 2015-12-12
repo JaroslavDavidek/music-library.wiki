@@ -33,6 +33,8 @@ example [http://localhost:8080/pa165​/rest/songs/1/listByGenre](http://localho
 
 ### CREATE
 
+[http://localhost:8080/pa165​/rest/songs/create](http://localhost:8080/pa165​/rest/songs/create)
+
 ### DELETE
 
 ### PUT
