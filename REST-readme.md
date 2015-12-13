@@ -3,15 +3,15 @@
 **The rest interface is accessible at​:**
 [_http://localhost:8080/pa165​/rest_](http://localhost:8080/pa165​/rest) (the number of the port may vary according to your Apache Tomcat settings), the REST interface is available for Song entity only. Please note that all commands are using/producing "Content-Type:application/json".
 
-## Supported commands:
+## Supported methods:
 
 ### GET
 
 _http://localhost:8080/pa165​/rest/songs/{id}_ where {id} is the id of song you want to get,
 example [http://localhost:8080/pa165​/rest/songs/1](http://localhost:8080/pa165​/rest/songs/1)
 
-_http://localhost:8080/pa165​/rest/songs/{title}_ where {title} is the title of song you want to get,
-example [http://localhost:8080/pa165​/rest/songs/Trashed](http://localhost:8080/pa165​/rest/songs/Trashed)
+_http://localhost:8080/pa165​/rest/songs/title={title}_ where {title} is the title of song you want to get,
+example [http://localhost:8080/pa165​/rest/songs/title=Trashed](http://localhost:8080/pa165​/rest/songs/title=Trashed)
 
 [http://localhost:8080/pa165​/rest/songs/list](http://localhost:8080/pa165​/rest/songs/list) which will list all stored songs
 
@@ -37,5 +37,23 @@ example [http://localhost:8080/pa165​/rest/songs/1/listByGenre](http://localho
 
 ### DELETE
 
+http://localhost:8080/pa165​/rest/songs/{id} where {id} is the id of song, which should be deleted,
+example [http://localhost:8080/pa165​/rest/songs/2](http://localhost:8080/pa165​/rest/songs/2)
+
 ### PUT
+
+http://localhost:8080/pa165​/rest/songs/{id}/title - updates song title, which is supplemented as a PUT request body
+
+http://localhost:8080/pa165​/rest/songs/{id}/bitrate - updates song bitrate, which is supplemented as a PUT request body
+
+http://localhost:8080/pa165​/rest/songs/{id}/albumPosition - updates song album position, which is supplemented as a PUT request body
+
+http://localhost:8080/pa165​/rest/songs/{id}/commentary - updates song commentary, which is supplemented as a PUT request body
+
+http://localhost:8080/pa165​/rest/songs/{id}/album - updates song album id, which is supplemented as a PUT request body
+
+http://localhost:8080/pa165​/rest/songs/{id}/musician - updates song musician id, which is supplemented as a PUT request body
+
+http://localhost:8080/pa165​/rest/songs/{id}/genre - updates song genre id, which is supplemented as a PUT request body
+
 
