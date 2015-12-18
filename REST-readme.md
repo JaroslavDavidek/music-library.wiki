@@ -39,24 +39,28 @@ Post method to create a new entity of song. Requires to supplement a JSONObject 
 
 ### DELETE
 
-Delete method used to remove existing entity of song. URL requires parameter of {id} which is the id of song to be deleted.
-**URL:** http://localhost:8080/pa165​/rest/songs/{id} where {id} is the id of song, which should be deleted,
+Delete method used to remove existing entity of song. URL requires parameter of {id} which is the id of song to be deleted.  
+**URL:** http://localhost:8080/pa165​/rest/songs/{id} where {id} is the id of song, which should be deleted.  
 **example:** _$ curl -i -X DELETE http://localhost:8080/pa165/rest/songs/1_
 
 ### PUT
 
-http://localhost:8080/pa165​/rest/songs/{id}/title - updates song title, which is supplemented as a PUT request body
+Put method to update specified attribute of song entity. Requires JSONObject containing attribute to update.  
+**URL:** http://localhost:8080/pa165​/rest/songs/{id}/[attribute] where {id} is id of updated song and [attribute] is one from [title, bitrate, albumPosition, commentary, album, musician, genre]
 
-http://localhost:8080/pa165​/rest/songs/{id}/bitrate - updates song bitrate, which is supplemented as a PUT request body
+**examples:**
+_$ curl -i -H "Content-Type: application/json" -X PUT -d '{"title":"Back in Black"}' http://localhost:8080/pa165/rest/songs/1/title_
 
-http://localhost:8080/pa165​/rest/songs/{id}/albumPosition - updates song album position, which is supplemented as a PUT request body
+_$ curl -i -H "Content-Type: application/json" -X PUT -d '{"albumId": 1}' http://localhost:8080/pa165/rest/songs/1/album_
 
-http://localhost:8080/pa165​/rest/songs/{id}/commentary - updates song commentary, which is supplemented as a PUT request body
+_$ curl -i -H "Content-Type: application/json" -X PUT -d '{"musicianId": 1}' http://localhost:8080/pa165/rest/songs/1/musician_
 
-http://localhost:8080/pa165​/rest/songs/{id}/album - updates song album id, which is supplemented as a PUT request body
+_$ curl -i -H "Content-Type: application/json" -X PUT -d '{"genreId":1}' http://localhost:8080/pa165/rest/songs/1/genre_
 
-http://localhost:8080/pa165​/rest/songs/{id}/musician - updates song musician id, which is supplemented as a PUT request body
+_$ curl -i -H "Content-Type: application/json" -X PUT -d '{"bitrate":256}' http://localhost:8080/pa165/rest/songs/1/bitrate_
 
-http://localhost:8080/pa165​/rest/songs/{id}/genre - updates song genre id, which is supplemented as a PUT request body
+_$ curl -i -H "Content-Type: application/json" -X PUT -d '{"albumPosition": 3}' http://localhost:8080/pa165/rest/songs/1/albumPosition_
+
+_$ curl -i -H "Content-Type: application/json" -X PUT -d '{"commentary":"Simple test commentary."}' http://localhost:8080/pa165/rest/songs/1/commentary_
 
 
