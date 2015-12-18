@@ -34,13 +34,14 @@ example [http://localhost:8080/pa165​/rest/songs/1/listByGenre](http://localho
 ### CREATE
 
 Post method to create a new entity of song. Requires to supplement a JSONObject containing specified attributes (all attributes are included in example call).  
-**URL:**[http://localhost:8080/pa165​/rest/songs/create](http://localhost:8080/pa165​/rest/songs/create)  
+**URL:** [http://localhost:8080/pa165​/rest/songs/create](http://localhost:8080/pa165​/rest/songs/create)  
 **example:**_$ curl -i -H "Content-Type: application/json" -X POST -d '{"title":"Back in Black", "albumId":1, "musicianId":1, "genreId":1, "bitrate":10, "albumPosition":1, "commentary":"commentary"}' http://localhost:8080/pa165/rest/songs/create_
 
 ### DELETE
 
-http://localhost:8080/pa165​/rest/songs/{id} where {id} is the id of song, which should be deleted,
-example [http://localhost:8080/pa165​/rest/songs/2](http://localhost:8080/pa165​/rest/songs/2)
+Delete method used to remove existing entity of song. URL requires parameter of {id} which is the id of song to be deleted.
+**URL:** http://localhost:8080/pa165​/rest/songs/{id} where {id} is the id of song, which should be deleted,
+**example:** _$ curl -i -X DELETE http://localhost:8080/pa165/rest/songs/1_
 
 ### PUT
 
