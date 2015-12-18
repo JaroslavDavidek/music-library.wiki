@@ -48,7 +48,7 @@ Delete method used to remove existing entity of song. URL requires parameter of 
 Put method to update specified attribute of song entity. Requires JSONObject containing attribute to update.  
 **URL:** http://localhost:8080/pa165​/rest/songs/{id}/[attribute] where {id} is id of updated song and [attribute] is one from [title, bitrate, albumPosition, commentary, album, musician, genre]
 
-**examples:**
+**examples:**  
 _$ curl -i -H "Content-Type: application/json" -X PUT -d '{"title":"Back in Black"}' http://localhost:8080/pa165/rest/songs/1/title_
 
 _$ curl -i -H "Content-Type: application/json" -X PUT -d '{"albumId": 1}' http://localhost:8080/pa165/rest/songs/1/album_
