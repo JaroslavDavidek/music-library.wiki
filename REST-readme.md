@@ -45,22 +45,9 @@ Delete method used to remove existing entity of song. URL requires parameter of 
 
 ### PUT
 
-Put method to update specified attribute of song entity. Requires JSONObject containing attribute to update.  
-**URL:** http://localhost:8080/pa165​/rest/songs/{id}/[attribute] where {id} is id of updated song and [attribute] is one from [title, bitrate, albumPosition, commentary, album, musician, genre]
+Update method used to update existing entity of song. URL does not require any parameters.  
+**URL:** http://localhost:8084/pa165/rest/songs/update
+example body: {"id":1,"title":"Back Black","album":{"id":3},"genre":{"id":1},"musician":{"id":5},"bitrate":256,"albumPosition":8,"commentary":"ategthe"}
 
-**examples:**  
-_$ curl -i -H "Content-Type: application/json" -X PUT -d '{"title":"Back in Black"}' http://localhost:8080/pa165/rest/songs/1/title_
-
-_$ curl -i -H "Content-Type: application/json" -X PUT -d '{"albumId": 1}' http://localhost:8080/pa165/rest/songs/1/album_
-
-_$ curl -i -H "Content-Type: application/json" -X PUT -d '{"musicianId": 1}' http://localhost:8080/pa165/rest/songs/1/musician_
-
-_$ curl -i -H "Content-Type: application/json" -X PUT -d '{"genreId":1}' http://localhost:8080/pa165/rest/songs/1/genre_
-
-_$ curl -i -H "Content-Type: application/json" -X PUT -d '{"bitrate":256}' http://localhost:8080/pa165/rest/songs/1/bitrate_
-
-_$ curl -i -H "Content-Type: application/json" -X PUT -d '{"albumPosition": 3}' http://localhost:8080/pa165/rest/songs/1/albumPosition_
-
-_$ curl -i -H "Content-Type: application/json" -X PUT -d '{"commentary":"Simple test commentary."}' http://localhost:8080/pa165/rest/songs/1/commentary_
-
+**example:** _$ curl -i -H "Content-Type: application/json" -X PUT -d '{"id":1,"title":"Back Black","album":{"id":3},"genre":{"id":1},"musician":{"id":5},"bitrate":256,"albumPosition":8,"commentary":"ategthe"}' http://localhost:8080/pa165/rest/songs/update_
 
