@@ -47,6 +47,7 @@ Delete method used to remove existing entity of song. URL requires parameter of 
 
 Update method used to update existing entity of song. URL does not require any parameters.  
 **URL:** [http://localhost:8084/pa165/rest/songs/update](http://localhost:8084/pa165/rest/songs/update) 
+
 example body: {"id":1,"title":"Back Black","album":{"id":3},"genre":{"id":1},"musician":{"id":5},"bitrate":256,"albumPosition":8,"commentary":"ategthe"}
 
 **example:** _$ curl -i -H "Content-Type: application/json" -X PUT -d '{"id":1,"title":"Back Black","album":{"id":3},"genre":{"id":1},"musician":{"id":5},"bitrate":256,"albumPosition":8,"commentary":"ategthe"}' http://localhost:8080/pa165/rest/songs/update_
